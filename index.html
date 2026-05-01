@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidad Agency | Premium Marketing & Ads in Duhok</title>
+    <meta name="description" content="Sidad Agency offers creative marketing and ads for business growth in Kurdistan, Duhok.">
+    
+    <!-- Google Fonts for Luxury Aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-gold: #D4AF37;
+            --primary-gold-hover: #b5952f;
+            --bg-dark: #0a0a0a;
+            --bg-card: #141414;
+            --text-light: #f5f5f5;
+            --text-muted: #a3a3a3;
+            --border-color: #2a2a2a;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .brand-font {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Layout Utility */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-gold);
+            color: var(--bg-dark);
+            border: 2px solid var(--primary-gold);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-gold-hover);
+            border-color: var(--primary-gold-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-gold);
+            border: 2px solid var(--primary-gold);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-gold);
+            color: var(--bg-dark);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            position: relative;
+            background: radial-gradient(circle at center, #1a1a1a 0%, var(--bg-dark) 70%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            line-height: 1.2;
+            margin-bottom: 24px;
+            color: #ffffff;
+        }
+
+        .hero h1 span {
+            color: var(--primary-gold);
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Services Section */
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: #fff;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+        }
+
+        /* About & Trust Section */
+        .about-section {
+            background-color: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .about-content {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 24px;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .trust-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-item strong {
+            display: block;
+            font-size: 1.25rem;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .trust-item span {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Location & Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .contact-info {
+            background-color: var(--bg-card);
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 24px;
+        }
+
+        .contact-item svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--primary-gold);
+            margin-right: 16px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-details h4 {
+            color: #fff;
+            margin-bottom: 4px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+        }
+
+        .contact-details p, .contact-details a {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-details a:hover {
+            color: var(--primary-gold);
+        }
+
+        .contact-action-box {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .contact-action-box h3 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            color: var(--primary-gold);
+        }
+
+        .contact-action-box p {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .action-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #fff;
+            border: 2px solid #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            border-color: #128C7E;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-dark);
+            border-top: 1px solid var(--border-color);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 1.25rem;
+            color: var(--primary-gold);
+            margin-bottom: 16px;
+        }
+
+        .footer-text {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .trust-grid {
+                flex-direction: column;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo brand-font">Sidad Agency</div>
+            <div>
+                <a href="https://wa.me/07507951232" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Elevate Your Brand with <span>Creative Marketing</span></h1>
+                <p>We deliver premium advertising and marketing strategies dedicated to driving real business growth in Kurdistan, Duhok.</p>
+                <div class="hero-buttons">
+                    <a href="https://www.google.com/maps/place/%D8%AF%D8%B1%DB%8C%D9%85+%D8%B3%DB%8C%D8%AA%DB%8C%E2%80%AD/@36.8598411,42.9813613,15z/data=!4m2!3m1!1s0x0:0xc7c2d3276bd02c40?g_ep=Eg1tbF8yMDI2MDQyN18wIOC7DCoASAJQAg%3D%3D" target="_blank" class="btn btn-primary">Visit Us</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Expertise</h2>
+                <p>Specialized solutions designed to increase your visibility and maximize your potential.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Creative Marketing & Ads</h3>
+                    <p>Strategic marketing initiatives and impactful ad placements focused exclusively on driving measurable business growth for local and regional brands.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Trust Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2>The Sidad Agency Standard</h2>
+                <p>Located in Duhok Kro, Sidad Agency is built on a foundation of professional excellence. We understand the Kurdistan market and design custom advertising strategies that speak directly to your audience.</p>
+                
+                <div class="trust-grid">
+                    <div class="trust-item">
+                        <strong>Local Expertise</strong>
+                        <span>Serving Kurdistan & Duhok</span>
+                    </div>
+                    <div class="trust-item">
+                        <strong>Growth Focused</strong>
+                        <span>Results-Driven Marketing</span>
+                    </div>
+                    <div class="trust-item">
+                        <strong>Premium Service</strong>
+                        <span>Dedicated Client Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Contact Info Card -->
+                <div class="contact-info">
+                    <h3 class="brand-font" style="font-size: 1.75rem; color: var(--primary-gold); margin-bottom: 32px;">Get in Touch</h3>
+                    
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Duhok Kro<br>Kurdistan, Duhok</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>12:00 PM - 7:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:sidadnawzad12345@gmail.com">sidadnawzad12345@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <a href="tel:07507951232">07507951232</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Box -->
+                <div class="contact-action-box">
+                    <h3>Ready to Grow?</h3>
+                    <p>Reach out today to discuss how we can elevate your brand with strategic ads and marketing.</p>
+                    <div class="action-buttons">
+                        <a href="tel:07507951232" class="btn btn-primary">Call Now</a>
+                        <a href="https://wa.me/07507951232" class="btn btn-whatsapp" target="_blank">Message on WhatsApp</a>
+                        <a href="https://www.google.com/maps/place/%D8%AF%D8%B1%DB%8C%D9%85+%D8%B3%DB%8C%D8%AA%DB%8C%E2%80%AD/@36.8598411,42.9813613,15z/data=!4m2!3m1!1s0x0:0xc7c2d3276bd02c40?g_ep=Eg1tbF8yMDI2MDQyN18wIOC7DCoASAJQAg%3D%3D" class="btn btn-secondary" target="_blank">Get Directions</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo brand-font">Sidad Agency</div>
+            <p class="footer-text">Duhok Kro, Kurdistan, Duhok | 07507951232</p>
+            <p class="footer-text" style="margin-top: 16px; opacity: 0.5;">&copy; 2026 Sidad Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
